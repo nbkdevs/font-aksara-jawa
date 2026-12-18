@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cek Font Aksara Jawa: uji tampilan Unicode U+A980–A9DF</title>
+<meta name="description" content="Periksa apakah sebuah font dapat menampilkan Aksara Jawa (blok Unicode Javanese, U+A980–U+A9DF) atau hanya kotak kosong. Berjalan offline di peramban.">
+<style>
+@font-face { font-family: 'CekFontPembanding'; src: url(data:font/ttf;base64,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KP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAEAGQAAAJYArwAAwAHAAsADwAAMxEhESUhESERARcBJQEHAWQB9P5IAXz+hAFUKP6sAVT+rCgBVAK8/UQ8AkT95AIcKP3kKAIcKP3kAAAAAAwAlgABAAAAAAABABEAAAABAAAAAAACAAcAEQABAAAAAAADAB0AGAABAAAAAAAEABkANQABAAAAAAAFAAsATgABAAAAAAAGABkAWQADAAEECQABACIAcgADAAEECQACAA4AlAADAAEECQADADoAogADAAEECQAEADIA3AADAAEECQAFABYBDgADAAEECQAGADIBJENla0ZvbnRQZW1iYW5kaW5nUmVndWxhckNla0ZvbnRQZW1iYW5kaW5nIFJlZ3VsYXIgMS4wQ2VrRm9udFBlbWJhbmRpbmcgUmVndWxhclZlcnNpb24gMS4wQ2VrRm9udFBlbWJhbmRpbmctUmVndWxhcgBDAGUAawBGAG8AbgB0AFAAZQBtAGIAYQBuAGQAaQBuAGcAUgBlAGcAdQBsAGEAcgBDAGUAawBGAG8AbgB0AFAAZQBtAGIAYQBuAGQAaQBuAGcAIABSAGUAZwB1AGwAYQByACAAMQAuADAAQwBlAGsARgBvAG4AdABQAGUAbQBiAGEAbgBkAGkAbgBnACAAUgBlAGcAdQBsAGEAcgBWAGUAcgBzAGkAbwBuACAAMQAuADAAQwBlAGsARgBvAG4AdABQAGUAbQBiAGEAbgBkAGkAbgBnAC0AUgBlAGcAdQBsAGEAcgACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGIAAAECAQMBBAEFAQYBBwEIAQkBCgELAQwBDQEOAQ8BEAERARIBEwEUARUBFgEXARgBGQEaARsBHAEdAR4BHwEgASEBIgEjASQBJQEmAScBKAEpASoBKwEsAS0BLgEvATABMQEyATMBNAE1ATYBNwE4ATkBOgE7ATwBPQE+AT8BQAFBAUIBQwFEAUUBRgFHAUgBSQFKAUsBTAFNAU4BTwFQAVEBUgFTAVQBVQFWAVcBWAFZAVoBWwFcAV0BXgFfAWABYQFiBWRhc2FyA2owMANqMDEDajAyA2owMwNqMDQDajA1A2owNgNqMDcDajA4A2owOQNqMTADajExA2oxMgNqMTMDajE0A2oxNQNqMTYDajE3A2oxOANqMTkDajIwA2oyMQNqMjIDajIzA2oyNANqMjUDajI2A2oyNwNqMjgDajI5A2ozMANqMzEDajMyA2ozMwNqMzQDajM1A2ozNgNqMzcDajM4A2ozOQNqNDADajQxA2o0MgNqNDMDajQ0A2o0NQNqNDYDajQ3A2o0OANqNDkDajUwA2o1MQNqNTIDajUzA2o1NANqNTUDajU2A2o1NwNqNTgDajU5A2o2MANqNjEDajYyA2o2MwNqNjQDajY1A2o2NgNqNjcDajY4A2o2OQNqNzADajcxA2o3MgNqNzMDajc0A2o3NQNqNzYDajc3A2o3OANqNzkDajgwA2o4MQNqODIDajgzA2o4NANqODUDajg2A2o4NwNqODgDajg5A2o5MANqOTEDajkyA2o5MwNqOTQDajk1) format('truetype'); }
+:root { --bg:#fbf3e2; --card:#fffaf0; --brown:#4a2c17; --brown2:#6b4226; --gold:#c8962e; --line:#e2cfa6; --ink:#2b1a0e; --ok:#2e7d32; --bad:#b3261e; --warn:#9a6b00; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, 'Segoe UI', Roboto, Arial, sans-serif; }
+main { max-width: 980px; margin: 0 auto; padding: 18px 16px 32px; }
+h1 { margin: 0; font-size: 22px; color: var(--brown); }
+h2 { font-size: 17px; color: var(--brown); margin: 22px 0 8px; }
+.sub { color: var(--brown2); margin: 4px 0 14px; }
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.baris { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end; }
+label.f { display: flex; flex-direction: column; gap: 3px; font-weight: 600; color: var(--brown); font-size: 13px; }
+select, input[type=text] { font: inherit; padding: 6px 8px; border: 2px solid var(--line); border-radius: 8px; background: #fff; min-width: 220px; }
+input[type=file] { font: inherit; font-size: 13px; }
+button { font: inherit; font-weight: 600; padding: 7px 14px; border-radius: 8px; border: 1px solid var(--brown); background: var(--brown); color: #fff3d6; cursor: pointer; }
+button.kedua { background: var(--card); color: var(--brown); border-color: var(--brown2); }
+.ringkas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.kartu { flex: 1 1 150px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+.kartu b { display: block; font-size: 22px; }
+.kartu.ok b { color: var(--ok); } .kartu.bad b { color: var(--bad); }
+#kesimpulan { margin: 12px 0 0; font-weight: 600; }
+table { border-collapse: collapse; width: 100%; background: #fff; font-size: 13.5px; }
+th, td { border: 1px solid var(--line); padding: 5px 7px; text-align: left; vertical-align: middle; }
+#daftar th:nth-child(2) { width: 150px; } #daftar td:nth-child(2) { text-align: center; }
+#rinci td:nth-child(2) { width: 80px; }
+th { background: #f5e6c4; color: var(--brown); }
+td.g { font-size: 30px; line-height: 1.6; text-align: center; width: 70px; }
+td.st.ok { color: var(--ok); font-weight: 600; } td.st.bad { color: var(--bad); font-weight: 600; } td.st.na { color: var(--brown2); }
+code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; }
+.kisi { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 6px; }
+.sel { background: #fff; border: 1px solid var(--line); border-radius: 8px; text-align: center; padding: 4px 2px 3px; }
+.sel .c { font-size: 30px; line-height: 1.7; min-height: 52px; display: flex; align-items: center; justify-content: center; }
+.sel .k { font-size: 10.5px; color: var(--brown2); }
+.sel.bad { border-color: var(--bad); background: #fdecea; }
+.sel.na { opacity: .55; }
+.contoh { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 680px) { .contoh { grid-template-columns: 1fr; } }
+.kotak { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+.kotak .lbl { font-size: 12.5px; color: var(--brown2); }
+.kotak .t { font-size: 32px; line-height: 1.9; min-height: 60px; word-break: break-all; }
+.kecil { font-size: 12.5px; color: var(--brown2); }
+.note { margin-top: 18px; font-size: 12.5px; color: var(--brown2); }
+footer { margin-top: 12px; font-size: 13px; color: var(--brown2); }
+footer a { color: var(--brown); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Cek Font Aksara Jawa</h1>
+  <p class="sub">Periksa apakah sebuah font dapat menampilkan Aksara Jawa (blok Unicode Javanese, U+A980–U+A9DF) atau hanya menampilkan kotak kosong (tofu). Semua pemeriksaan berjalan di peramban Anda; tidak ada data yang dikirim.</p>
+
+  <section class="panel">
+    <div class="baris">
+      <label class="f">Font yang dipasang di perangkat
+        <select id="pilih"></select>
+      </label>
+      <label class="f">Atau ketik nama font
+        <input id="nama" type="text" placeholder="mis. Noto Sans Javanese" spellcheck="false">
+      </label>
+      <label class="f">Atau buka berkas font (.ttf, .otf, .woff, .woff2)
+        <input id="berkas" type="file" accept=".ttf,.otf,.woff,.woff2,font/ttf,font/otf,font/woff,font/woff2">
+      </label>
+      <button id="cek" type="button">Periksa</button>
+    </div>
+    <p id="dipakai" class="kecil" style="margin:8px 0 0"></p>
+    <div class="ringkas" id="ringkas" hidden>
+      <div class="kartu ok"><span>Didukung font ini</span><b id="n-ok">0</b></div>
+      <div class="kartu bad"><span>Tidak didukung (tampil kotak/pengganti)</span><b id="n-bad">0</b></div>
+      <div class="kartu"><span>Karakter yang diperiksa</span><b id="n-all">0</b></div>
+    </div>
+    <p id="kesimpulan"></p>
+  </section>
+
+  <h2>Font Aksara Jawa di perangkat ini</h2>
+  <p class="kecil" style="margin-top:0">Daftar ini memeriksa font-font yang umum memuat glyph Aksara Jawa. Hasil "terpasang" berarti peramban dapat memakai font tersebut untuk aksara ꦲ.</p>
+  <table id="daftar"><thead><tr><th>Font</th><th>ꦲ dengan font ini</th><th>Status</th></tr></thead><tbody></tbody></table>
+
+  <h2>Seluruh blok Javanese (U+A980–U+A9DF)</h2>
+  <p class="kecil" style="margin-top:0">Setiap kotak digambar dengan font yang diperiksa, lalu font pembanding. Bila font yang diperiksa tidak memiliki glyph untuk karakter itu, tampil kotak silang dari font pembanding dan kotak ditandai merah. Lima titik kode U+A9CE dan U+A9DA–U+A9DD belum ditetapkan Unicode.</p>
+  <div class="kisi" id="kisi"></div>
+
+  <h2>Tabel rinci</h2>
+  <table id="rinci"><thead><tr><th>Kode</th><th>Karakter</th><th>Nama Unicode</th><th>Jenis</th><th>Status</th></tr></thead><tbody></tbody></table>
+
+  <h2>Uji susunan (pembentukan teks)</h2>
+  <p class="kecil" style="margin-top:0">Selain memiliki glyph, aplikasi harus menyusun sandhangan dan pasangan dengan benar. Bandingkan tampilan dengan font yang diperiksa (kiri) dan tampilan biasa peramban (kanan). Bila tanda bertumpuk atau pasangan tidak turun ke bawah, masalahnya ada pada pembentukan teks, bukan hanya font.</p>
+  <div class="contoh" id="contoh"></div>
+
+  <p class="note">Catatan: hasil pemeriksaan adalah petunjuk, bukan jaminan. Peramban dapat mengganti karakter yang tidak ada di font yang dipilih dengan font lain di perangkat, sehingga aksara kadang tetap tampil walau font tersebut tidak memuatnya. Alat ini mendeteksi penggantian itu dengan font pembanding, tetapi tampilan akhir tetap bergantung pada peramban, sistem operasi, dan aplikasi tujuan. Periksa kembali tampilan di aplikasi tempat teks akan dipakai.</p>
+  <footer>Panduan memilih dan memasang <a href="https://alihaksarajawa.id/blog/font-aksara-jawa/">Font Aksara Jawa</a> serta cara mengatasi aksara yang tampil kotak. Dibuat oleh Alih Aksara Jawa · Lisensi MIT · Kontak: nbkdevs@gmail.com</footer>
+</main>
+<script>
+(function () {
+  'use strict';
+  var DATA = [[43392, "JAVANESE SIGN PANYANGGA", "Mn"], [43393, "JAVANESE SIGN CECAK", "Mn"], [43394, "JAVANESE SIGN LAYAR", "Mn"], [43395, "JAVANESE SIGN WIGNYAN", "Mc"], [43396, "JAVANESE LETTER A", "Lo"], [43397, "JAVANESE LETTER I KAWI", "Lo"], [43398, "JAVANESE LETTER I", "Lo"], [43399, "JAVANESE LETTER II", "Lo"], [43400, "JAVANESE LETTER U", "Lo"], [43401, "JAVANESE LETTER PA CEREK", "Lo"], [43402, "JAVANESE LETTER NGA LELET", "Lo"], [43403, "JAVANESE LETTER NGA LELET RASWADI", "Lo"], [43404, "JAVANESE LETTER E", "Lo"], [43405, "JAVANESE LETTER AI", "Lo"], [43406, "JAVANESE LETTER O", "Lo"], [43407, "JAVANESE LETTER KA", "Lo"], [43408, "JAVANESE LETTER KA SASAK", "Lo"], [43409, "JAVANESE LETTER KA MURDA", "Lo"], [43410, "JAVANESE LETTER GA", "Lo"], [43411, "JAVANESE LETTER GA MURDA", "Lo"], [43412, "JAVANESE LETTER NGA", "Lo"], [43413, "JAVANESE LETTER CA", "Lo"], [43414, "JAVANESE LETTER CA MURDA", "Lo"], [43415, "JAVANESE LETTER JA", "Lo"], [43416, "JAVANESE LETTER NYA MURDA", "Lo"], [43417, "JAVANESE LETTER JA MAHAPRANA", "Lo"], [43418, "JAVANESE LETTER NYA", "Lo"], [43419, "JAVANESE LETTER TTA", "Lo"], [43420, "JAVANESE LETTER TTA MAHAPRANA", "Lo"], [43421, "JAVANESE LETTER DDA", "Lo"], [43422, "JAVANESE LETTER DDA MAHAPRANA", "Lo"], [43423, "JAVANESE LETTER NA MURDA", "Lo"], [43424, "JAVANESE LETTER TA", "Lo"], [43425, "JAVANESE LETTER TA MURDA", "Lo"], [43426, "JAVANESE LETTER DA", "Lo"], [43427, "JAVANESE LETTER DA MAHAPRANA", "Lo"], [43428, "JAVANESE LETTER NA", "Lo"], [43429, "JAVANESE LETTER PA", "Lo"], [43430, "JAVANESE LETTER PA MURDA", "Lo"], [43431, "JAVANESE LETTER BA", "Lo"], [43432, "JAVANESE LETTER BA MURDA", "Lo"], [43433, "JAVANESE LETTER MA", "Lo"], [43434, "JAVANESE LETTER YA", "Lo"], [43435, "JAVANESE LETTER RA", "Lo"], [43436, "JAVANESE LETTER RA AGUNG", "Lo"], [43437, "JAVANESE LETTER LA", "Lo"], [43438, "JAVANESE LETTER WA", "Lo"], [43439, "JAVANESE LETTER SA MURDA", "Lo"], [43440, "JAVANESE LETTER SA MAHAPRANA", "Lo"], [43441, "JAVANESE LETTER SA", "Lo"], [43442, "JAVANESE LETTER HA", "Lo"], [43443, "JAVANESE SIGN CECAK TELU", "Mn"], [43444, "JAVANESE VOWEL SIGN TARUNG", "Mc"], [43445, "JAVANESE VOWEL SIGN TOLONG", "Mc"], [43446, "JAVANESE VOWEL SIGN WULU", "Mn"], [43447, "JAVANESE VOWEL SIGN WULU MELIK", "Mn"], [43448, "JAVANESE VOWEL SIGN SUKU", "Mn"], [43449, "JAVANESE VOWEL SIGN SUKU MENDUT", "Mn"], [43450, "JAVANESE VOWEL SIGN TALING", "Mc"], [43451, "JAVANESE VOWEL SIGN DIRGA MURE", "Mc"], [43452, "JAVANESE VOWEL SIGN PEPET", "Mn"], [43453, "JAVANESE CONSONANT SIGN KERET", "Mn"], [43454, "JAVANESE CONSONANT SIGN PENGKAL", "Mc"], [43455, "JAVANESE CONSONANT SIGN CAKRA", "Mc"], [43456, "JAVANESE PANGKON", "Mc"], [43457, "JAVANESE LEFT RERENGGAN", "Po"], [43458, "JAVANESE RIGHT RERENGGAN", "Po"], [43459, "JAVANESE PADA ANDAP", "Po"], [43460, "JAVANESE PADA MADYA", "Po"], [43461, "JAVANESE PADA LUHUR", "Po"], [43462, "JAVANESE PADA WINDU", "Po"], [43463, "JAVANESE PADA PANGKAT", "Po"], [43464, "JAVANESE PADA LINGSA", "Po"], [43465, "JAVANESE PADA LUNGSI", "Po"], [43466, "JAVANESE PADA ADEG", "Po"], [43467, "JAVANESE PADA ADEG ADEG", "Po"], [43468, "JAVANESE PADA PISELEH", "Po"], [43469, "JAVANESE TURNED PADA PISELEH", "Po"], [43470, null, null], [43471, "JAVANESE PANGRANGKEP", "Lm"], [43472, "JAVANESE DIGIT ZERO", "Nd"], [43473, "JAVANESE DIGIT ONE", "Nd"], [43474, "JAVANESE DIGIT TWO", "Nd"], [43475, "JAVANESE DIGIT THREE", "Nd"], [43476, "JAVANESE DIGIT FOUR", "Nd"], [43477, "JAVANESE DIGIT FIVE", "Nd"], [43478, "JAVANESE DIGIT SIX", "Nd"], [43479, "JAVANESE DIGIT SEVEN", "Nd"], [43480, "JAVANESE DIGIT EIGHT", "Nd"], [43481, "JAVANESE DIGIT NINE", "Nd"], [43482, null, null], [43483, null, null], [43484, null, null], [43485, null, null], [43486, "JAVANESE PADA TIRTA TUMETES", "Po"], [43487, "JAVANESE PADA ISEN-ISEN", "Po"]];
+  var PEMBANDING = 'CekFontPembanding';
+  var DASAR = '\uE000';
+  var FONT_UMUM = ['Noto Sans Javanese', 'Noto Serif Javanese', 'Tuladha Jejeg', 'Javanese Text', 'Hanacaraka', 'Prada', 'JG Aksara Jawa', 'Noto Sans', 'Arial', 'Times New Roman', 'Segoe UI', 'Tahoma', 'Roboto'];
+  var JENIS = { Lo: 'aksara/huruf', Mn: 'tanda gabung', Mc: 'tanda gabung', Nd: 'angka', Po: 'tanda baca', Pd: 'tanda baca' };
+  var CONTOH = [
+    ['Aksara pokok', 'ꦲꦤꦕꦫꦏꦢꦠꦱꦮꦭ'],
+    ['Sandhangan vokal', 'ꦏꦶꦏꦸꦏꦼꦏꦺꦏꦺꦴ'],
+    ['Konsonan akhir', 'ꦩꦁꦏꦠ꧀ꦱꦩ꧀ꦥꦸꦤ꧀'],
+    ['Pasangan', 'ꦱꦩ꧀ꦥꦸꦤ꧀ꦲꦏ꧀ꦱꦫꦗꦮ'],
+    ['Cakra, keret, pengkal', 'ꦏꦿꦠꦺꦴꦤ꧀ꦱꦠꦿꦏꦂꦪ'],
+    ['Rekan dan murda', 'ꦥ꦳ꦠ꧀ꦮꦯꦸꦫꦧꦪ'],
+    ['Angka dan tanda baca', '꧋꧒꧐꧒꧖꧈ꦲꦤꦕꦫꦏ꧉꧋']
+  ];
+
+  var cv = document.createElement('canvas'); cv.width = 140; cv.height = 140;
+  var cx = cv.getContext('2d', { willReadFrequently: true });
+  var fontDimuat = null; // {nama, face}
+
+  function gambar(font, teks) {
+    cx.clearRect(0, 0, cv.width, cv.height);
+    cx.font = '48px ' + font;
+    cx.fillStyle = '#000';
+    cx.textBaseline = 'alphabetic';
+    cx.fillText(teks, 30, 80);
+    return cx.getImageData(0, 0, cv.width, cv.height).data;
+  }
+  function sama(a, b) {
+    if (a.length !== b.length) return false;
+    for (var i = 0; i < a.length; i++) if (a[i] !== b[i]) return false;
+    return true;
+  }
+  function kutip(nama) { return '"' + nama.replace(/["\\]/g, '\\$&') + '"'; }
+
+  // Apakah [font] sendiri (bukan font pengganti) menyediakan glyph untuk [teks]?
+  function didukung(font, teks) {
+    var a = gambar(font + ', ' + kutip(PEMBANDING), teks);
+    var b = gambar(kutip(PEMBANDING), teks);
+    return !sama(a, b);
+  }
+  function ujiKarakter(font, cp, cat) {
+    var ch = String.fromCodePoint(cp);
+    if (cat === 'Mn' || cat === 'Mc') return didukung(font, DASAR + ch);
+    return didukung(font, ch);
+  }
+
+  function namaTampil(n) {
+    if (!n) return '(belum ditetapkan)';
+    return n.replace('JAVANESE ', '').toLowerCase().replace(/^./, function (c) { return c.toUpperCase(); });
+  }
+
+  function fontDipilih() {
+    if (fontDimuat) return { css: kutip(fontDimuat.nama), label: fontDimuat.nama + ' (dari berkas)' };
+    var n = document.getElementById('nama').value.trim() || document.getElementById('pilih').value;
+    return { css: kutip(n), label: n };
+  }
+
+  function periksa() {
+    var f = fontDipilih();
+    document.getElementById('dipakai').textContent = 'Font yang diperiksa: ' + f.label;
+    var ok = 0, bad = 0, total = 0;
+    var kisi = document.getElementById('kisi'); kisi.textContent = '';
+    var tb = document.querySelector('#rinci tbody'); tb.textContent = '';
+    DATA.forEach(function (d) {
+      var cp = d[0], nama = d[1], cat = d[2];
+      var ch = String.fromCodePoint(cp);
+      var kode = 'U+' + cp.toString(16).toUpperCase();
+      var gabung = cat === 'Mn' || cat === 'Mc';
+      var tampil = gabung ? 'ꦏ' + ch : ch;
+      var status;
+      if (!nama) status = 'na';
+      else { total++; status = ujiKarakter(f.css, cp, cat) ? 'ok' : 'bad'; if (status === 'ok') ok++; else bad++; }
+
+      var sel = document.createElement('div');
+      sel.className = 'sel' + (status === 'bad' ? ' bad' : status === 'na' ? ' na' : '');
+      sel.title = kode + ' ' + (nama || 'belum ditetapkan');
+      var c = document.createElement('div'); c.className = 'c';
+      c.style.fontFamily = f.css + ', ' + kutip(PEMBANDING);
+      c.textContent = nama ? tampil : '';
+      var k = document.createElement('div'); k.className = 'k'; k.textContent = kode;
+      sel.appendChild(c); sel.appendChild(k); kisi.appendChild(sel);
+
+      var tr = document.createElement('tr');
+      [kode, nama ? tampil : '', namaTampil(nama), nama ? (JENIS[cat] || cat) : '—'].forEach(function (v, i) {
+        var td = document.createElement('td');
+        td.textContent = v;
+        if (i === 0) td.innerHTML = '<code>' + kode + '</code>';
+        if (i === 1) { td.className = 'g'; td.style.fontFamily = f.css + ', ' + kutip(PEMBANDING); }
+        tr.appendChild(td);
+      });
+      var st = document.createElement('td');
+      st.className = 'st ' + status;
+      st.textContent = status === 'ok' ? 'Didukung' : status === 'bad' ? 'Tidak didukung' : 'Tidak dipakai';
+      tr.appendChild(st); tb.appendChild(tr);
+    });
+    document.getElementById('ringkas').hidden = false;
+    document.getElementById('n-ok').textContent = ok;
+    document.getElementById('n-bad').textContent = bad;
+    document.getElementById('n-all').textContent = total;
+    var ks = document.getElementById('kesimpulan');
+    if (ok === total) ks.textContent = 'Font ini memuat semua ' + total + ' karakter Aksara Jawa yang ditetapkan Unicode. Periksa juga uji susunan di bawah.';
+    else if (ok === 0) ks.textContent = 'Font ini tidak memuat karakter Aksara Jawa. Aksara akan tampil dengan font pengganti atau sebagai kotak.';
+    else ks.textContent = 'Font ini memuat ' + ok + ' dari ' + total + ' karakter Aksara Jawa; ' + bad + ' karakter tidak didukung.';
+    contoh(f.css);
+  }
+
+  function contoh(font) {
+    var w = document.getElementById('contoh'); w.textContent = '';
+    CONTOH.forEach(function (c) {
+      var k = document.createElement('div'); k.className = 'kotak';
+      var l = document.createElement('div'); l.className = 'lbl'; l.textContent = c[0] + ' — font yang diperiksa';
+      var t = document.createElement('div'); t.className = 't'; t.lang = 'jv'; t.style.fontFamily = font + ', ' + kutip(PEMBANDING); t.textContent = c[1];
+      var l2 = document.createElement('div'); l2.className = 'lbl'; l2.textContent = 'Tampilan biasa peramban';
+      var t2 = document.createElement('div'); t2.className = 't'; t2.lang = 'jv'; t2.style.fontFamily = "'Noto Sans Javanese', 'Javanese Text', sans-serif"; t2.textContent = c[1];
+      k.appendChild(l); k.appendChild(t); k.appendChild(l2); k.appendChild(t2);
+      w.appendChild(k);
+    });
+  }
+
+  function daftarUmum() {
+    var tb = document.querySelector('#daftar tbody'); tb.textContent = '';
+    FONT_UMUM.forEach(function (n) {
+      var ada = didukung(kutip(n), 'ꦲ');
+      var tr = document.createElement('tr');
+      var a = document.createElement('td'); a.textContent = n;
+      var b = document.createElement('td'); b.className = 'g'; b.style.fontFamily = kutip(n) + ', ' + kutip(PEMBANDING); b.textContent = 'ꦲ';
+      var c = document.createElement('td'); c.className = 'st ' + (ada ? 'ok' : 'bad');
+      c.textContent = ada ? 'Dapat menampilkan Aksara Jawa' : 'Tidak memuat Aksara Jawa / tidak terpasang';
+      tr.appendChild(a); tr.appendChild(b); tr.appendChild(c); tb.appendChild(tr);
+    });
+  }
+
+  function isiPilihan() {
+    var s = document.getElementById('pilih');
+    FONT_UMUM.concat(['serif', 'sans-serif', 'monospace']).forEach(function (n) {
+      var o = document.createElement('option'); o.value = n; o.textContent = n; s.appendChild(o);
+    });
+  }
+
+  document.getElementById('cek').addEventListener('click', periksa);
+  document.getElementById('pilih').addEventListener('change', function () { document.getElementById('nama').value = ''; fontDimuat = null; document.getElementById('berkas').value = ''; periksa(); });
+  document.getElementById('nama').addEventListener('change', function () { fontDimuat = null; periksa(); });
+  document.getElementById('berkas').addEventListener('change', function (e) {
+    var file = e.target.files && e.target.files[0];
+    if (!file) return;
+    file.arrayBuffer().then(function (buf) {
+      var nama = 'BerkasUji' + Date.now();
+      var face = new FontFace(nama, buf);
+      return face.load().then(function () {
+        document.fonts.add(face);
+        fontDimuat = { nama: nama, face: face, asli: file.name };
+        periksa();
+        document.getElementById('dipakai').textContent = 'Font yang diperiksa: ' + file.name + ' (dari berkas)';
+      });
+    }).catch(function () {
+      document.getElementById('dipakai').textContent = 'Berkas font tidak dapat dibaca oleh peramban ini.';
+    });
+  });
+
+  function mulai() {
+    isiPilihan();
+    daftarUmum();
+    periksa();
+    window.__cekFontSiap = true;
+  }
+  if (document.fonts && document.fonts.load) {
+    Promise.all([document.fonts.load('48px ' + kutip(PEMBANDING), 'ꦲ'), document.fonts.load('48px ' + kutip(PEMBANDING), DASAR)]).then(mulai, mulai);
+  } else mulai();
+})();
+</script>
+</body>
+</html>
