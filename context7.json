@@ -1,0 +1,10 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Cek Font Aksara Jawa",
+  "description": "Alat satu berkas HTML untuk memeriksa apakah sebuah font dapat menampilkan Aksara Jawa (Unicode U+A980–U+A9DF) atau hanya kotak kosong (tofu).",
+  "excludeFiles": ["STATUS.md", "BRAND.md"],
+  "rules": [
+    "Alat memeriksa 91 karakter yang ditetapkan di blok Javanese U+A980–U+A9DF.",
+    "Hasil pemeriksaan adalah petunjuk, bukan jaminan; tampilan akhir bergantung pada peramban dan sistem operasi."
+  ]
+}

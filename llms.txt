@@ -1,0 +1,20 @@
+# Cek Font Aksara Jawa
+
+> Alat satu berkas HTML untuk memeriksa apakah sebuah font dapat menampilkan Aksara Jawa (blok Unicode Javanese, U+A980–U+A9DF) atau hanya menampilkan kotak kosong (tofu). Berjalan offline di peramban, tanpa pemasangan dan tanpa pelacakan. Hasil pemeriksaan adalah petunjuk, bukan jaminan.
+
+Cek Font Aksara Jawa memeriksa 91 karakter yang ditetapkan di blok Javanese. Pengguna memilih font yang terpasang, mengetik nama font, atau membuka berkas font (.ttf, .otf, .woff, .woff2). Alat menampilkan ringkasan jumlah karakter yang didukung, kisi seluruh blok dengan karakter yang tidak didukung ditandai merah, tabel rinci (kode, karakter, nama Unicode, jenis, status), dan uji susunan untuk sandhangan, pasangan, cakra, keret, pengkal, rekan, angka, dan tanda baca.
+
+## Dokumentasi
+
+- [README repositori](https://github.com/nbkdevs/font-aksara-jawa/blob/master/README.md): ringkasan, fitur, dan cara kerja pemeriksa font
+- [Rilis v1.0.0](https://github.com/nbkdevs/font-aksara-jawa/releases/tag/v1.0.0): unduhan berkas `cek-font-aksara-jawa.html`
+
+## Panduan
+
+- [Font Aksara Jawa](https://alihaksarajawa.id/blog/font-aksara-jawa/): panduan memilih font Aksara Jawa dan mengatasi aksara yang tampil sebagai kotak
+
+## Catatan
+
+- Font pembanding dibuat sendiri (`tools/buat_font_pembanding.py`, fontTools) dan disertakan di dalam berkas HTML sebagai data base64.
+- Tampilan akhir tetap bergantung pada peramban, sistem operasi, dan aplikasi tujuan.
+- Lisensi MIT. Dibuat oleh Alih Aksara Jawa. Kontak: nbkdevs@gmail.com.
