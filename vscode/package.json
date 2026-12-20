@@ -1,0 +1,96 @@
+{
+  "name": "aksara-jawa",
+  "displayName": "Aksara Jawa",
+  "description": "Cek dan hitung karakter Aksara Jawa (Unicode U+A980–U+A9DF) di berkas atau pilihan, deteksi karakter di luar blok, ubah pilihan Latin ke Aksara Jawa dan sebaliknya, serta sisipkan karakter Aksara Jawa. Berjalan offline.",
+  "version": "1.0.0",
+  "publisher": "nbkdevs",
+  "author": "Alih Aksara Jawa",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nbkdevs/font-aksara-jawa.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nbkdevs/font-aksara-jawa/issues"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other",
+    "Formatters"
+  ],
+  "keywords": [
+    "aksara jawa",
+    "aksara-jawa",
+    "hanacaraka",
+    "javanese",
+    "javanese script",
+    "alih aksara",
+    "transliterasi",
+    "unicode",
+    "font"
+  ],
+  "galleryBanner": {
+    "color": "#4a2e1a",
+    "theme": "dark"
+  },
+  "main": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      {
+        "command": "aksaraJawa.hitungKarakter",
+        "title": "Hitung karakter Aksara Jawa (berkas/pilihan)",
+        "category": "Aksara Jawa"
+      },
+      {
+        "command": "aksaraJawa.deteksiDiLuarBlok",
+        "title": "Deteksi karakter di luar blok Javanese",
+        "category": "Aksara Jawa"
+      },
+      {
+        "command": "aksaraJawa.latinKeJawa",
+        "title": "Ubah pilihan: Latin ke Aksara Jawa",
+        "category": "Aksara Jawa"
+      },
+      {
+        "command": "aksaraJawa.jawaKeLatin",
+        "title": "Ubah pilihan: Aksara Jawa ke Latin",
+        "category": "Aksara Jawa"
+      },
+      {
+        "command": "aksaraJawa.sisipkanKarakter",
+        "title": "Sisipkan karakter Aksara Jawa",
+        "category": "Aksara Jawa"
+      },
+      {
+        "command": "aksaraJawa.salinSebagaiJawa",
+        "title": "Salin berkas/pilihan sebagai Aksara Jawa",
+        "category": "Aksara Jawa"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "aksaraJawa.latinKeJawa",
+          "when": "editorHasSelection",
+          "group": "aksaraJawa@1"
+        },
+        {
+          "command": "aksaraJawa.jawaKeLatin",
+          "when": "editorHasSelection",
+          "group": "aksaraJawa@2"
+        },
+        {
+          "command": "aksaraJawa.hitungKarakter",
+          "group": "aksaraJawa@3"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}

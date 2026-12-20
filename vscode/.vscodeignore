@@ -1,0 +1,6 @@
+.vscodeignore
+test/**
+release/**
+images/raw/**
+*.vsix
+.gitignore
