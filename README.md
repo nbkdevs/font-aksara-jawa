@@ -23,6 +23,10 @@ Font pembanding dibuat dengan `tools/buat_font_pembanding.py` (fontTools) dan di
 
 Hasil pemeriksaan adalah petunjuk, bukan jaminan; tampilan akhir tetap bergantung pada peramban, sistem operasi, dan aplikasi tujuan.
 
+## Ekstensi VS Code
+
+Untuk memeriksa dukungan font langsung di editor, tersedia ekstensi [Aksara Jawa di Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=nbkdevs.aksara-jawa).
+
 ## Struktur
 - `html/cek-font-aksara-jawa.html` — alat pemeriksa font (satu berkas)
 - `tools/buat_font_pembanding.py` — pembuat font pembanding (`pembanding.ttf`)
